@@ -32,6 +32,7 @@ echo "qemu $*" >> "$STUB_LOG"
 name=""; pidfile=""
 while [ $# -gt 0 ]; do case "$1" in -name) name=$2; shift;; -pidfile) pidfile=$2; shift;; esac; shift; done
 bash -c 'sleep 300; true' "$name" >/dev/null 2>&1 </dev/null &
+for _ in $(seq 100); do grep -q "$name" /proc/$!/cmdline 2>/dev/null && break; sleep 0.02; done
 echo $! > "$pidfile"
 """
 QEMU_IMG = r"""#!/bin/bash
