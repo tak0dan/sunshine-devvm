@@ -1,0 +1,7 @@
+#!/usr/bin/env python3
+import os
+import sys
+here = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
+sys.path.insert(0, here if os.path.isdir(os.path.join(here, "sunshine_devvm")) else "/usr/lib/sunshine-devvm")
+from sunshine_devvm.gui import main
+sys.exit(main(sys.argv[1:]))

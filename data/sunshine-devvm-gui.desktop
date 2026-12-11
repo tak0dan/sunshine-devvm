@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Sunshine DevVM
+GenericName=Boot Sunshine OS from its repository
+Comment=Pull the SunshineOS repository and boot its filesystem in a VM or a container
+Comment[uk]=Завантажити файлову систему Sunshine OS з репозиторію у віртуальній машині або контейнері
+Exec=sunshine-devvm-gui
+Icon=computer
+Terminal=false
+Categories=Development;System;Emulator;
+Keywords=sunshine;vm;qemu;docker;podman;canopus;devvm;
